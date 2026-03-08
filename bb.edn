@@ -1,0 +1,3 @@
+{:tasks
+ {watch (shell "npx shadow-cljs watch app")
+  compile (shell "npx shadow-cljs compile app")}}

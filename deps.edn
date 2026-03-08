@@ -1,0 +1,6 @@
+{:paths ["src" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.2"}
+        org.replikativ/datahike {:mvn/version "0.7.1647"}}
+
+ :aliases
+ {:fe {:extra-deps {thheller/shadow-cljs {:mvn/version "2.28.18"}}}}}
